@@ -27,5 +27,6 @@ Here are some ideas to get you started:
 | **Flappy bird** | Python pygame-ce | [▶️](https://programiscicez.github.io/flappy_bird_pygame_2026-27_IVTPa/docs/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/flappy_bird_pygame_2026-27_IVTPa) |
 | **Tetris** | Python pygame-ce | [▶️](https://programiscicez.github.io/Tetris_pygame_2026-27_IVTPa/build/web) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/Tetris_pygame_2026-27_IVTPa) |
 | **JumpQuest** | Python pygame-ce | [▶️](https://programiscicez.github.io/JumpQuest_pygame_2026-27_IVTPb/gra/build/web) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/JumpQuest_pygame_2026-27_IVTPb) |
+| **Wędrowiec** | Python pygame-ce | [▶️](https://programiscicez.github.io/wedrowiec_pygame_2026-27_IVTPb/build/web) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/wedrowiec_pygame_2026-27_IVTPb) |
 
 
