@@ -12,6 +12,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
 # Nasze projekty
 
 ## 🎮 Gry 2026/27
@@ -19,5 +20,7 @@ Here are some ideas to get you started:
 | Projekt | Język | Zagraj | Źródła |
 |---|:---:|:---:|:---:|
 | **BlackJack** | Python pygame-ce | [▶️](https://programiscicez.github.io/BlackJack-in-pygame_2026-27_IVTPa/build/web/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/BlackJack-in-pygame_2026-27_IVTPa) |
-| **saper** | Python pygame-ce | [▶️](https://programiscicez.github.io/saper_pygame_2026-27_4TPa/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/saper_pygame_2026-27_4TPa) |
+| **Saper** | Python pygame-ce | [▶️](https://programiscicez.github.io/saper_pygame_2026-27_4TPa/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/saper_pygame_2026-27_4TPa) |
 | **Gra rytmiczna** | Python pygame-ce | [▶️](https://programiscicez.github.io/Gra-Rytmiczna_pygame_2026-27_4TPa/docs/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/Gra-Rytmiczna_pygame_2026-27_4TPa) |
+| **Kosmiczny zbieracz** | Python pygame-ce | [▶️](https://programiscicez.github.io/KosmicznyZbieracz_pygame_2026-27-IVTPa/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/KosmicznyZbieracz_pygame_2026-27-IVTPa) |
+
