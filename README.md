@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 | **Dungeon runner** | Python pygame-ce | [▶️](https://programiscicez.github.io/wedrowiec_pygame_2026-27_IVTPb/build/web) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/wedrowiec_pygame_2026-27_IVTPb) |
 | **Shooter game** | Python pygame-ce | [▶️](https://programiscicez.github.io/shooter_pygame_2026-27_IVTPb/build/web/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/shooter_pygame_2026-27_IVTPb) |
 | **Snake** | Python pygame-ce | [▶️](https://programiscicez.github.io/snake_pygame_2026-27_IVTPb/build/web/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/snake_pygame_2026-27_IVTPb) |
-| **City builder** | Python pygame-ce | [▶️](https://programiscicez.github.io/CityBuilder_pygame_2026-27_IVTPb/build/web/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/CityBuilder_pygame_2026-27_IVTPb) |
+| **City builder** | Python pygame-ce | [▶️](https://programiscicez.github.io/CityBuilder_pygame_2026-27_IVTPb/docs/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/CityBuilder_pygame_2026-27_IVTPb) |
 
 
 
