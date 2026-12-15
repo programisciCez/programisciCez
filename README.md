@@ -29,5 +29,6 @@ Here are some ideas to get you started:
 | **JumpQuest** | Python pygame-ce | [▶️](https://programiscicez.github.io/JumpQuest_pygame_2026-27_IVTPb/gra/build/web) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/JumpQuest_pygame_2026-27_IVTPb) |
 | **Wędrowiec** | Python pygame-ce | [▶️](https://programiscicez.github.io/wedrowiec_pygame_2026-27_IVTPb/build/web) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/wedrowiec_pygame_2026-27_IVTPb) |
 | **Shooter game** | Python pygame-ce | [▶️](https://programiscicez.github.io/shooter_pygame_2026-27_IVTPb/build/web/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/shooter_pygame_2026-27_IVTPb) |
+| **Snake** | Python pygame-ce | [▶️](https://programiscicez.github.io/snake_pygame_2026-27_IVTPb/build/web/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/snake_pygame_2026-27_IVTPb) |
 
 
