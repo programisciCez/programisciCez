@@ -20,3 +20,4 @@ Here are some ideas to get you started:
 |---|:---:|:---:|
 | **BlackJack** | [▶️](https://programiscicez.github.io/BlackJack-in-pygame_2026-27_IVTPa/build/web/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/BlackJack-in-pygame_2026-27_IVTPa) |
 | **saper** | [▶️](https://programiscicez.github.io/saper_pygame_2026-27_4TPa/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/saper_pygame_2026-27_4TPa) |
+| **Gra rytmiczna** | [▶️](https://programiscicez.github.io/Gra-Rytmiczna_pygame_2026-27_4TPa/docs/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/Gra-Rytmiczna_pygame_2026-27_4TPa) |
