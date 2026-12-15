@@ -13,9 +13,10 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Nasze projekty
+# Centrum Kształcenia Zawodowego i Ustawicznego w Łodzi
+## Nasze projekty
 
-## 🎮 Gry 2026/27
+### 🎮 Gry 2026/27
 
 | Projekt | Język | Zagraj | Źródła |
 |---|:---:|:---:|:---:|
