@@ -12,9 +12,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-## nasze projekty
+# Nasze projekty
 
-## 🎮 gry 2026/27
-- [Blackjack](https://github.com/programisciCez/BlackJack-in-pygame_2026-27_IVTPa)
+## 🎮 Gry 2026/27
 
-
+| Projekt | Zagraj | Źródła |
+|---|:---:|:---:|
+| **Blackjack** | [▶️](https://mrpewix.github.io/BlackJack-in-pygame/build/web/index.html) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/BlackJack-in-pygame_2026-27_IVTPa) |
