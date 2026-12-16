@@ -22,6 +22,7 @@ Here are some ideas to get you started:
 |---|:---:|:---:|:---:|
 | **3 Minuty do Dzwonka** | Godot Engine | [▶️](https://programiscicez.github.io/project-ricochet/export/trzyMinuty.html) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/project-ricochet) |
 | **CKZiU Runner** | Godot Engine | [▶️](https://kruczek79.itch.io/ckziu-runner) | |
+| **Minigry** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/GraMemoryOrazQuizOSzkole) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/GraMemoryOrazQuizOSzkole) |
 
 ### 🎮 Gry 2026/27
 
