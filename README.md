@@ -7,7 +7,8 @@
 
 | Projekt | Technologia | Uruchom | Źródła | opis |
 |---|:---:|:---:|:---:|:---:|
-| **Quiz z biologii** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/quizBiologia_2023-24_IITP/pracanadziennauki.html) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/quizBiologia_2023-24_IITP) | **quiz z biologii** |
+| **Quiz z biologii** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/quizBiologia_2023-24_IITP/pracanadziennauki.html) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/quizBiologia_2023-24_IITP) | **praca na Dzień Nauki** |
+| **Kalkulator kwadratu** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/kalkulatorKwadratu_2023-34_2TP/naukacostam.html) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/kalkulatorKwadratu_2023-34_2TP) | **praca na Dzień Nauki** |
 
 ### 🎮 2025/26
 
