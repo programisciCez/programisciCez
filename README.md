@@ -6,11 +6,11 @@ examples/representation_solar_system
 
 | Projekt | Technologia | Uruchom | Źródła | opis |
 |---|:---:|:---:|:---:|:---:|
-| **Tablica Mendelejewa** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/periodic-table_2023-24_IITP/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/periodic-table_2023-24_IITP) | **praca na Dzień Nauki** |
+| **Tablica Mendelejewa** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/periodic-table_2023-24_IITP/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/periodic-table_2023-24_IITP) | **praca na Dzień Nauki 2024** |
 | **JSGL** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/JSGLDoc_2023-34_IITP/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/JSGL_2023-24_IITP) | **biblioteka do tworzenia gier 2D w języku JavaScript** |
-| **Quiz z biologii** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/quizBiologia_2023-24_IITP/pracanadziennauki.html) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/quizBiologia_2023-24_IITP) | **praca na Dzień Nauki** |
-| **Kalkulator kwadratu** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/kalkulatorKwadratu_2023-34_2TP/naukacostam.html) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/kalkulatorKwadratu_2023-34_2TP) | **praca na Dzień Nauki** |
-| **Fiszki naukowe** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/fiszkiNaukowe_2023-24_IITP/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/fiszkiNaukowe_2023-24_IITP) | **praca na Dzień Nauki** |
+| **Quiz z biologii** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/quizBiologia_2023-24_IITP/pracanadziennauki.html) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/quizBiologia_2023-24_IITP) | **praca na Dzień Nauki 2024** |
+| **Kalkulator kwadratu** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/kalkulatorKwadratu_2023-34_2TP/naukacostam.html) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/kalkulatorKwadratu_2023-34_2TP) | **praca na Dzień Nauki 2024** |
+| **Fiszki naukowe** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/fiszkiNaukowe_2023-24_IITP/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/fiszkiNaukowe_2023-24_IITP) | **praca na Dzień Nauki 2024** |
 
 ### 🎮 2025/26
 
