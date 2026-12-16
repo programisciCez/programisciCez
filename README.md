@@ -33,6 +33,7 @@ Here are some ideas to get you started:
 | **City Builder** | Python pygame-ce | [▶️](https://programiscicez.github.io/CityBuilder_pygame_2026-27_IVTPb/docs/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/CityBuilder_pygame_2026-27_IVTPb) |
 | **Virtual Monopoly** | Python pygame-ce | [▶️](https://programiscicez.github.io/wirtualna-gra-planszowa_2026-27_IVTPb/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/wirtualna-gra-planszowa_2026-27_IVTPb) |
 | **Burgery Pingwina** | Python pygame-ce | [▶️](https://programiscicez.github.io/burgeryPingwina_pygame_2026-27_IVTPb/build/web/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/burgeryPingwina_pygame_2026-27_IVTPb) |
+| **Arena Shooter** | Python pygame-ce | [▶️](https://programiscicez.github.io/arenaShooter_pygame_2026-27_IVTPb/build/web/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/arenaShooter_pygame_2026-27_IVTPb) |
 
 
 
