@@ -16,9 +16,15 @@ Here are some ideas to get you started:
 # Centrum Kształcenia Zawodowego i Ustawicznego w Łodzi
 ## Nasze projekty
 
+### 🎮 2025/26
+
+| Projekt | Technologia | Uruchom | Źródła |
+|---|:---:|:---:|:---:|
+| **3 Minuty do Dzwonka** | Godot Engine | [▶️](https://programiscicez.github.io/project-ricochet/export/trzyMinuty.html) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/project-ricochet) |
+
 ### 🎮 Gry 2026/27
 
-| Projekt | Język | Zagraj | Źródła |
+| Projekt | Technologia | Uruchom | Źródła |
 |---|:---:|:---:|:---:|
 | **BlackJack** | Python pygame-ce | [▶️](https://programiscicez.github.io/BlackJack-in-pygame_2026-27_IVTPa/build/web/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/BlackJack-in-pygame_2026-27_IVTPa) |
 | **Saper** | Python pygame-ce | [▶️](https://programiscicez.github.io/saper_pygame_2026-27_4TPa/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/saper_pygame_2026-27_4TPa) |
