@@ -1,4 +1,4 @@
-examples/representation_solar_system
+
 # Centrum Kształcenia Zawodowego i Ustawicznego w Łodzi
 ## Nasze projekty
 
@@ -12,6 +12,7 @@ examples/representation_solar_system
 | **Kalkulator kwadratu** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/kalkulatorKwadratu_2023-34_2TP/naukacostam.html) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/kalkulatorKwadratu_2023-34_2TP) | **praca na Dzień Nauki 2024** |
 | **Fiszki naukowe** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/fiszkiNaukowe_2023-24_IITP/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/fiszkiNaukowe_2023-24_IITP) | **praca na Dzień Nauki 2024** |
 | **Balls on planets** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/balls-on-planets_2023-24/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/balls-on-planets_2023-24) | **praca na Dzień Nauki 2024** |
+| **Science Day 2024** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/science-day-2024_2023-24/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/science-day-2024_2023-24) | **praca na Dzień Nauki 2024** |
 
 ### 🎮 2025/26
 
