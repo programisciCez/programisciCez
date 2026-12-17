@@ -14,6 +14,8 @@
 | **Balls on planets** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/balls-on-planets_2023-24/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/balls-on-planets_2023-24) | **praca na Dzień Nauki 2024** |
 | **Science Day 2024** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/science-day-2024_2023-24/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/science-day-2024_2023-24) | **praca na Dzień Nauki 2024** |
 | **Pi Monte Carlo** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/pi-monte-carlo_2023-24/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/pi-monte-carlo_2023-24) | **praca na Dzień Nauki 2024** |
+| **Wave generator** | HTML5 CSS JS | [▶️](https://programiscicez.github.io/wave-generator_2023-24/) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/programisciCez/wave-generator_2023-24) | **praca na Dzień Nauki 2024** |
+
 
 
 ### 🎮 2025/26
